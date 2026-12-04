@@ -1,0 +1,28 @@
+# Install into the SAME Python environment as your Jupyter notebooks (Anaconda),
+# so the saved model (scikit-learn / scikit-survival versions) loads exactly as it was trained.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic-settings>=2.2
+sqlalchemy>=2.0
+psycopg[binary]>=3.1        # only needed when DATABASE_URL points to PostgreSQL
+numpy<2
+pandas
+scipy
+scikit-learn
+scikit-survival
+joblib
+torch
+monai
+transformers
+nibabel
+SimpleITK
+openslide-python
+openslide-bin              # bundled OpenSlide library (Linux/Windows/macOS wheels)
+opencv-python-headless
+matplotlib
+Pillow
+reportlab>=4.0
+# PyRadiomics: on Python 3.12+ install from GitHub instead of PyPI:
+#   pip install "git+https://github.com/AIM-Harvard/pyradiomics.git"
+pyradiomics
