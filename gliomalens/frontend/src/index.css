@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-page text-ink font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-ink; }
+  ::selection { background: #E8F2FC; }
+}
+
+@layer components {
+  .card-surface { @apply bg-white rounded-lg shadow-card border border-border/70; }
+  .section-title { @apply text-xl md:text-2xl font-semibold tracking-tight; }
+  .muted { @apply text-ink-muted; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .checker { background-image: linear-gradient(45deg,#eef3f8 25%,transparent 25%),linear-gradient(-45deg,#eef3f8 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#eef3f8 75%),linear-gradient(-45deg,transparent 75%,#eef3f8 75%); background-size: 16px 16px; background-position: 0 0,0 8px,8px -8px,-8px 0; }
+}
